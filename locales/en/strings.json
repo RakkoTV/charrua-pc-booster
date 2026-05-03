@@ -1,0 +1,16 @@
+{
+  "title": "Charrúa PC Booster - Uruguayan Style Solutions",
+  "tab1": "Connection",
+  "tab2": "Maintenance",
+  "tab3": "Hardware Status",
+  "label_net": "Is Antel slow?",
+  "btn_net": "Flush DNS",
+  "status_net": "Waiting for diagnostic...",
+  "label_maint": "Deep Cleaning",
+  "btn_maint": "Repair Windows (SFC)",
+  "label_hw": "How is the machine?",
+  "cpu": "CPU:",
+  "ram": "RAM:",
+  "disk": "Disk C::",
+  "footer": "Follow me on my networks:"
+}

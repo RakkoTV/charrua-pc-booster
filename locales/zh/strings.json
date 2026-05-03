@@ -1,0 +1,16 @@
+{
+  "title": "Charrúa PC Booster - 乌拉圭风格的解决方案",
+  "tab1": "连接",
+  "tab2": "维护",
+  "tab3": "硬件状态",
+  "label_net": "网速很慢吗？",
+  "btn_net": "刷新DNS",
+  "status_net": "等待诊断...",
+  "label_maint": "深度清洁",
+  "btn_maint": "修复Windows (SFC)",
+  "label_hw": "机器状况如何？",
+  "cpu": "CPU:",
+  "ram": "内存:",
+  "disk": "磁盘 C:",
+  "footer": "在社交网络上关注我："
+}

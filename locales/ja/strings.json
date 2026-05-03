@@ -1,0 +1,16 @@
+{
+  "title": "Charrúa PC Booster - ウルグアイ流の解決策",
+  "tab1": "接続",
+  "tab2": "メンテナンス",
+  "tab3": "ハードウェアの状態",
+  "label_net": "インターネットが遅いですか？",
+  "btn_net": "DNSをフラッシュ",
+  "status_net": "診断待ち...",
+  "label_maint": "徹底的なクリーニング",
+  "btn_maint": "Windowsを修復 (SFC)",
+  "label_hw": "マシンの状態は？",
+  "cpu": "CPU:",
+  "ram": "メモリ:",
+  "disk": "ディスク C:",
+  "footer": "SNSでフォローしてください:"
+}
